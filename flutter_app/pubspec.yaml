@@ -37,7 +37,7 @@ dependencies:
   sqflite_common_ffi: ^2.4.7
   path_provider: ^2.1.6
   path: ^1.9.1
-  file_picker: ^13.4.0
+  file_picker: ^13.4.1
   image_picker: ^1.1.2
   shared_preferences: ^2.5.5
   onnxruntime: ^1.4.1
@@ -51,7 +51,7 @@ dependencies:
   web3dart: ^3.0.3
   convert: ^3.1.2
   pointycastle: ^4.0.0
-  google_mlkit_text_recognition: ^0.13.1
+  google_mlkit_text_recognition: ^1.0.3
 
 dev_dependencies:
   flutter_test:
